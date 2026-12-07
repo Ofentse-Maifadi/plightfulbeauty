@@ -1,0 +1,7 @@
+# ToDo
+
+- [ ] Build the responsive home page and brand header. **Acceptance criteria:** Build a modern, mobile-responsive static website for a young, trendy salon called “Plightful Beauty.” Use the uploaded images and build the layout around them. Use the uploaded logo in the header. The Home section must include a hero featuring one of the uploaded salon images and a “Book Now” button. The aesthetic must use a soft pink, gold, and white palette based on the salon imagery, with a clean, modern, booking-focused feel inspired by Sorbet and a youthful, high-end edge. Include smooth hover animations and a premium feel.
+- [ ] Present salon services and prices. **Acceptance criteria:** Include a Services section with a clean grid showing beauty services (including Nails, Lashes, Hair, etc.) with prices.
+- [ ] Enable booking by email app. **Acceptance criteria:** Include a booking form with Name, Email, Service, Date, and Time fields. On submit, JavaScript must open the user’s email app using a mailto link containing the booking details for the salon.
+- [ ] Provide salon contact and social links. **Acceptance criteria:** Include a footer with social media links and contact information.
+- [ ] Deliver a deployable vanilla static project. **Acceptance criteria:** Use HTML, CSS, and vanilla JavaScript; include a clean file structure with index.html, style.css, and script.js; make the site static, with no backend or database, ready to deploy directly to Vercel; keep the code clean and well-commented, ready to be pushed to GitHub and deployed on Vercel.
